@@ -1,0 +1,587 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .........Nav.... */
+nav {
+    display: grid;
+    grid-template-columns: 1fr 2.5fr 1fr;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.863);
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+nav a:hover {
+    color: rgb(255, 115, 0);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+/* ..........Shop-Dropdown... */
+.nav-shop-dropdown-list {
+    display: none;
+}
+
+.nav-shop-dropdown-list li {
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.nav-shop-dropdown-list a {
+    color: black;
+}
+
+.nav-shop-dropdown-list a:hover {
+    color: white;
+}
+
+.nav-shop-dropdown-list li:hover {
+    background-color: orange;
+}
+
+.nav-shop-dropdown:hover .nav-shop-dropdown-list {
+    position: absolute;
+    display: block;
+    background-color: white;
+    list-style: none;
+    min-width: 160px;
+    text-align: center;
+    z-index: 1;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px black;
+}
+
+/* .........Brand-dropdow.... */
+
+.nav-brand-dropdown-list {
+    display: none;
+}
+
+.nav-brand-dropdown-list li {
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.nav-brand-dropdown-list a {
+    color: black;
+}
+
+.nav-brand-dropdown-list a:hover {
+    color: white;
+}
+
+.nav-brand-dropdown-list li:hover {
+    background-color: orange;
+}
+
+.nav-brand-dropdown:hover .nav-brand-dropdown-list {
+    position: absolute;
+    display: block;
+    background-color: white;
+    list-style: none;
+    min-width: 160px;
+    text-align: center;
+    z-index: 1;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px black;
+}
+
+.nav-hr {
+    display: none;
+}
+
+.nav-three a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-three {
+    display: flex;
+    gap: 10px;
+    font-size: 17px;
+}
+
+.mobile {
+    display: none;
+}
+.login a {
+    text-decoration: none;
+    color: white;
+}
+
+.user-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.user-image img {
+    width: 40%;
+    border-radius: 50%;
+}
+
+.email-password {
+    width: 100%;
+    padding: 10px;
+}
+
+#user-button {
+    background: transparent;
+    border: none;
+}
+
+.day-btn {
+    border: none;
+    font-size: 20px;
+    color: white;
+    background: transparent;
+}
+
+#user-search {
+    margin-top: 200px;
+}
+
+#user-search-btn {
+    background: transparent;
+    border: none;
+}
+#toggle-button {
+  color: white;
+  background: transparent;
+  border: none;
+}
+.light-mode {
+  background-color: rgba(0, 0, 0, 0.832);
+}
+.light-mode .light-mode-hr-color {
+    color: white;
+}
+.light-mode .light-mode-h2-color {
+    color: white;
+}
+
+
+/* ........MAIN.... */
+
+.compair {
+    padding-top: 150px;
+    padding-bottom: 30px;
+    justify-items: center;
+    opacity: 0;
+    animation: comapir 2s linear forwards;
+    -webkit-animation: comapir 2s linear forwards;
+}
+@keyframes comapir {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+        scroll-behavior: smooth;
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(-30px);
+    }
+}
+
+.compair h2 {
+    font-size: 35px;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-transform: capitalize;
+}
+
+.compair-hr {
+    width: 80%;
+    margin: 20px 0px;
+}
+
+.compair-cards {
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.comapir-cards-row {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+.compair-card {
+    width: 290px;
+    height: 510px;
+    text-align: center;
+    color: orangered;
+    line-height: 30px;
+    background-color: white;
+}
+
+.compair-card img {
+    width: 90%;
+    height: 320px;
+    margin-top: 10px;
+}
+
+.compair-card h2 {
+
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.compair-card button {
+    background-color: orangered;
+    color: white;
+    text-transform: capitalize;
+    font-size: 15px;
+    padding: 14px;
+    border: none;
+}
+
+.compair-card button:hover {
+    background-color: rgb(4, 5, 14);
+}
+
+.compair-card button i {
+    color: white;
+}
+
+#plus-icon {
+    position: relative;
+    left: 53px;
+    bottom: 450px;
+}
+
+.compair-card:hover .wobble-hor-bottom {
+    -webkit-animation: wobble-hor-bottom .8s both;
+    animation: wobble-hor-bottom .8s both
+}
+
+@-webkit-keyframes wobble-hor-bottom {
+    0%, 100% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+        -webkit-transform-origin: 50% 50%;
+        transform-origin: 50% 50%
+    }
+
+    15% {
+        -webkit-transform: translateX(-30px) rotate(-6deg);
+        transform: translateX(-30px) rotate(-6deg)
+    }
+
+    30% {
+        -webkit-transform: translateX(15px) rotate(6deg);
+        transform: translateX(15px) rotate(6deg)
+    }
+
+    45% {
+        -webkit-transform: translateX(-15px) rotate(-3.6deg);
+        transform: translateX(-15px) rotate(-3.6deg)
+    }
+
+    60% {
+        -webkit-transform: translateX(9px) rotate(2.4deg);
+        transform: translateX(9px) rotate(2.4deg)
+    }
+
+    75% {
+        -webkit-transform: translateX(-6px) rotate(-1.2deg);
+        transform: translateX(-6px) rotate(-1.2deg)
+    }
+}
+
+@keyframes wobble-hor-bottom {
+    0%, 100% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+        -webkit-transform-origin: 50% 50%;
+        transform-origin: 50% 50%
+    }
+
+    15% {
+        -webkit-transform: translateX(-30px) rotate(-6deg);
+        transform: translateX(-30px) rotate(-6deg)
+    }
+
+    30% {
+        -webkit-transform: translateX(15px) rotate(6deg);
+        transform: translateX(15px) rotate(6deg)
+    }
+
+    45% {
+        -webkit-transform: translateX(-15px) rotate(-3.6deg);
+        transform: translateX(-15px) rotate(-3.6deg)
+    }
+
+    60% {
+        -webkit-transform: translateX(9px) rotate(2.4deg);
+        transform: translateX(9px) rotate(2.4deg)
+    }
+
+    75% {
+        -webkit-transform: translateX(-6px) rotate(-1.2deg);
+        transform: translateX(-6px) rotate(-1.2deg)
+    }
+}
+
+
+
+
+
+
+
+
+/* ........Footer.... */
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    background-color: rgba(0, 0, 0, 0.863);
+    color: grey;
+    height: 100%;
+    padding: 30px;
+    font-family: sans-serif;
+    line-height: 30px;
+}
+
+footer h3 {
+    text-transform: uppercase;
+    font-size: 20px;
+    padding-bottom: 20px;
+    color: rgba(255, 255, 255, 0.767);
+}
+
+.customer-care {
+    justify-content: center;
+}
+
+.information a {
+    list-style: none;
+    text-decoration: none;
+    color: grey;
+}
+
+.follow-us-links {
+    list-style: none;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+}
+
+.follow-us-links li {
+    color: white;
+    font-size: 25px;
+    border: 1px solid;
+    width: 30%;
+    height: 50px;
+    border-radius: 15px;
+    text-align: center;
+    align-content: center;
+}
+
+.follow-us-links li:hover {
+    color: rgba(255, 0, 0, 0.678);
+    border: 1px solid rgba(255, 0, 0, 0.644);
+    cursor: pointer;
+}
+
+.facebook {
+    background-color: rgb(17, 82, 223);
+}
+
+.twitter {
+    background-color: rgb(101, 151, 243);
+}
+
+.google {
+    background-color: rgb(244, 103, 103);
+}
+
+.instagram {
+    background-color: rgb(233, 40, 88);
+}
+
+.linkdin {
+    background-color: rgb(0, 123, 231);
+}
+
+.github {
+    background-color: rgb(53, 52, 52);
+}
+
+/* ..........Media Quary..... */
+@media (max-width: 600px) {
+
+    /* ....NAV... */
+    nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr 0.5fr;
+
+    }
+
+    .nav-two {
+        display: none;
+    }
+
+    /* ........new-work... */
+    .mobile {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #Menu-button {
+        background: transparent;
+        border: none;
+        font-size: 20px;
+
+    }
+
+    #mobileMenu {
+        width: 75%;
+    }
+
+    .offcanvas-header {
+        background-color: gray;
+    }
+    .offcanvas-header span {
+        color: orangered;
+        text-decoration: none;
+        font-size: 30px;
+        font-weight: bold;
+        margin-right: 5px;
+    }
+    .offcanvas h5 {
+        text-decoration: underline;
+    }
+
+    .offcanvas-body ul {
+        list-style: none;
+    }
+
+    .offcanvas-body ul a {
+        text-decoration: none;
+        color: rgba(0, 0, 0, 0.866);
+    }
+
+    .offcanvas-body ul a:hover {
+        color: orangered;
+    }
+
+    /* .........Main.... */
+    .compair h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .compair-card {
+        width: 180px;
+        height: 370px;
+        line-height: 20px;
+    }
+
+    .compair-card img {
+        height: 220px;
+    }
+
+    .compair-card h2 {
+        font-size: 20px;
+    }
+
+    .compair-card button {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    #plus-icon {
+        position: relative;
+        left: 8px;
+        bottom: 310px;
+    }
+
+    /* ....FOOTER... */
+    footer {
+        display: flex;
+        flex-flow: row wrap;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 990px) {
+
+    /* ....NAv... */
+    nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 100px;
+    }
+
+    .nav-hr {
+        display: grid;
+        grid-row: 2;
+        grid-column: 1/-1;
+        display: flex;
+        width: 90%;
+        height: 3px;
+        background-color: aliceblue;
+        border: none;
+    }
+
+    .nav-two {
+        display: grid;
+        grid-row: 3;
+        grid-column: 1/-1;
+    }
+
+    /* .......main.... */
+    .compair-card {
+        width: 150px;
+        height: 340px;
+        line-height: 20px;
+    }
+
+    .compair-card img {
+        height: 200px;
+    }
+
+    .compair-card h2 {
+        font-size: 18px;
+    }
+
+    .compair-card button {
+        padding: 10px;
+        font-size: 10px;
+    }
+
+    #plus-icon {
+        position: relative;
+        left: 12px;
+        bottom: 290px;
+    }
+
+    /* ....FOOTER... */
+    footer {
+        display: flex;
+        flex-flow: row wrap;
+    }
+}

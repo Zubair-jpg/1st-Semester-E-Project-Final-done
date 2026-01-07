@@ -1,0 +1,407 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* .........Nav.... */
+/* ........Nav logo... */
+nav {
+  display: grid;
+  grid-template-columns: 1fr 2.5fr 1fr;
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+  text-transform: uppercase;
+  background-color: rgba(0, 0, 0, 0.863);
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+nav a:hover {
+  color: rgb(255, 115, 0);
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+/* ..........Shop-Dropdown... */
+.nav-shop-dropdown-list {
+  display: none;
+}
+
+.nav-shop-dropdown-list li {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.nav-shop-dropdown-list a {
+  color: black;
+}
+
+.nav-shop-dropdown-list a:hover {
+  color: white;
+}
+
+.nav-shop-dropdown-list li:hover {
+  background-color: orange;
+}
+
+.nav-shop-dropdown:hover .nav-shop-dropdown-list {
+  position: absolute;
+  display: block;
+  background-color: white;
+  list-style: none;
+  min-width: 160px;
+  text-align: center;
+  z-index: 1;
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px black;
+}
+
+/* .........Brand-dropdow.... */
+
+.nav-brand-dropdown-list {
+  display: none;
+}
+
+.nav-brand-dropdown-list li {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.nav-brand-dropdown-list a {
+  color: black;
+}
+
+.nav-brand-dropdown-list a:hover {
+  color: white;
+}
+
+.nav-brand-dropdown-list li:hover {
+  background-color: orange;
+}
+
+.nav-brand-dropdown:hover .nav-brand-dropdown-list {
+  position: absolute;
+  display: block;
+  background-color: white;
+  list-style: none;
+  min-width: 160px;
+  text-align: center;
+  z-index: 1;
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px black;
+}
+
+.nav-hr {
+  display: none;
+}
+
+.nav-three a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-three {
+  display: flex;
+  gap: 10px;
+  font-size: 17px;
+}
+
+.mobile {
+  display: none;
+}
+/* ....New-Work.... */
+.login a {
+  text-decoration: none;
+  color: white;
+}
+
+.user-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.user-image img {
+  width: 40%;
+  border-radius: 50%;
+}
+
+.email-password {
+  width: 100%;
+  padding: 10px;
+}
+
+#user-button {
+  background: transparent;
+  border: none;
+}
+
+.day-btn {
+  border: none;
+  font-size: 20px;
+  color: white;
+  background: transparent;
+}
+
+#user-search {
+  margin-top: 200px;
+}
+
+#user-search-btn {
+  background: transparent;
+  border: none;
+}
+#toggle-button {
+  color: white;
+  background: transparent;
+  border: none;
+}
+.light-mode {
+  background-color: rgba(0, 0, 0, 0.832);
+}
+.light-mode .product-card {
+  background-color: white;
+}
+.dark-mode {
+  background-color: white;
+}
+.light-mode .special-card {
+  background-color: white;
+  border-radius: 20px;
+}
+.light-mode .blog-card {
+  background-color: white;
+  border-radius: 10px;
+}
+.light-mode .blog-card img {
+  border-radius: 10px 10px 0px 0px;
+}
+.light-mode .blog-card button {
+  margin-left: 2px;
+}
+.light-mode .light-mode-h2-color {
+  color: white;
+}
+.light-mode .light-mode-hr-color {
+  color: white;
+  height: 5px;
+}
+
+/* ........Footer.... */
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 30px;
+  background-color: rgb(18, 27, 39);
+  color: grey;
+  height: 100%;
+  padding: 30px;
+  font-family: sans-serif;
+  line-height: 30px;
+}
+
+footer h3 {
+  text-transform: uppercase;
+  font-size: 20px;
+  padding-bottom: 20px;
+  color: rgba(255, 255, 255, 0.767);
+}
+
+.customer-care {
+  justify-content: center;
+}
+
+.information a {
+  list-style: none;
+  text-decoration: none;
+  color: grey;
+}
+
+.follow-us-links {
+  list-style: none;
+  display: flex;
+  flex-flow: row wrap;
+  gap: 10px;
+}
+
+.follow-us-links li {
+  color: white;
+  font-size: 25px;
+  border: 1px solid;
+  width: 30%;
+  height: 50px;
+  border-radius: 15px;
+  text-align: center;
+  align-content: center;
+}
+
+.follow-us-links li:hover {
+  color: rgba(255, 0, 0, 0.678);
+  border: 1px solid rgba(255, 0, 0, 0.644);
+  cursor: pointer;
+}
+
+.facebook {
+  background-color: rgb(17, 82, 223);
+}
+
+.twitter {
+  background-color: rgb(101, 151, 243);
+}
+
+.google {
+  background-color: rgb(244, 103, 103);
+}
+
+.instagram {
+  background-color: rgb(233, 40, 88);
+}
+
+.linkdin {
+  background-color: rgb(0, 123, 231);
+}
+
+.github {
+  background-color: rgb(53, 52, 52);
+}
+
+/* ..........Media Quary..... */
+@media (max-width: 600px) {
+  /* ....NAV... */
+  header {
+    height: 100px;
+  }
+  nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.5fr;
+  }
+
+  .nav-two {
+    display: none;
+  }
+  /* ........new-work... */
+  .mobile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #Menu-button {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+  }
+
+  #mobileMenu {
+    width: 75%;
+  }
+
+  .offcanvas-header {
+    background-color: gray;
+  }
+  .offcanvas-header span {
+    color: orangered;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 5px;
+  }
+  .offcanvas h5 {
+    text-decoration: underline;
+  }
+
+  .offcanvas-body ul {
+    list-style: none;
+  }
+
+  .offcanvas-body ul a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.866);
+  }
+
+  .offcanvas-body ul a:hover {
+    color: orangered;
+  }
+
+  /* .........Main.... */
+  #video {
+    display: none;
+  }
+  main {
+    margin: 0;
+    padding: 0;
+  }
+  .details {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+   .details .img {
+    width: 100%;
+    height: 400px;
+  }
+
+  /* ....FOOTER... */
+  footer {
+    margin-top: 100%;
+    height: 900px;
+    display: flex;
+    flex-flow: row wrap;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 990px) {
+  /* ....NAv... */
+  body {
+    display: grid;
+    grid-template-rows: 0.5fr 3.2fr 2fr;
+  }
+  nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100px;
+  }
+
+  .nav-hr {
+    display: grid;
+    grid-row: 2;
+    grid-column: 1/-1;
+    display: flex;
+    width: 90%;
+    height: 3px;
+    background-color: aliceblue;
+    border: none;
+  }
+
+  .nav-two {
+    display: grid;
+    grid-row: 3;
+    grid-column: 1/-1;
+  }
+
+  /* .......main.... */
+  #video {
+    height: 400px;
+    width: 100%;
+    margin-top: 0;
+    background-color: black;
+  }
+  /* ....FOOTER... */
+  footer {
+    display: flex;
+    flex-flow: row wrap;
+  }
+}
